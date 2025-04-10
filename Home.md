@@ -1,4 +1,4 @@
 Welcome to the MagicTP wiki!
 
-Contect:
-* Config file and features
+Content:
+* [Config file and features](../Config-files-and-advanced-features)
